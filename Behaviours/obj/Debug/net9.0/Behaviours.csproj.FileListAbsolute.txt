@@ -1,0 +1,5 @@
+C:\Users\larry\source\repos\ERP_MicroServices\Behaviours\obj\Debug\net9.0\Behaviours.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\larry\source\repos\ERP_MicroServices\Behaviours\obj\Debug\net9.0\Behaviours.AssemblyInfoInputs.cache
+C:\Users\larry\source\repos\ERP_MicroServices\Behaviours\obj\Debug\net9.0\Behaviours.AssemblyInfo.cs
+C:\Users\larry\source\repos\ERP_MicroServices\Behaviours\obj\Debug\net9.0\Behaviours.csproj.CoreCompileInputs.cache
+C:\Users\larry\source\repos\ERP_MicroServices\Behaviours\obj\Debug\net9.0\Behaviours.csproj.AssemblyReference.cache

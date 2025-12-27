@@ -1,0 +1,996 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\data\\interceptors\\auditableentityinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\data\\interceptors\\auditableentityinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\data\\configurations\\orderlineconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\data\\configurations\\orderlineconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\data\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\data\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\data\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\data\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94522C90-9E0F-47A7-B887-16ECDC99C0EA}|OrderAPI\\OrderAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orderapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94522C90-9E0F-47A7-B887-16ECDC99C0EA}|OrderAPI\\OrderAPI.csproj|solutionrelative:orderapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\extensions\\databaseextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\extensions\\databaseextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\orders.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\orders.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\data\\migrations\\20251227180012_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\data\\migrations\\20251227180012_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94522C90-9E0F-47A7-B887-16ECDC99C0EA}|OrderAPI\\OrderAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orderapi\\orderapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{94522C90-9E0F-47A7-B887-16ECDC99C0EA}|OrderAPI\\OrderAPI.csproj|solutionrelative:orderapi\\orderapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EE9B472-B9DC-4C43-A2B7-C3EA2CDC776D}|Orders.Application\\Orders.Application.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EE9B472-B9DC-4C43-A2B7-C3EA2CDC776D}|Orders.Application\\Orders.Application.csproj|solutionrelative:orders.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94522C90-9E0F-47A7-B887-16ECDC99C0EA}|OrderAPI\\OrderAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orderapi\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94522C90-9E0F-47A7-B887-16ECDC99C0EA}|OrderAPI\\OrderAPI.csproj|solutionrelative:orderapi\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72A39AD-B72C-49EE-866E-F6BBCE32D05C}|Orders.Infrastructure\\Orders.Infrastructure.csproj|solutionrelative:orders.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\events\\ordercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\events\\ordercreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\events\\orderupdatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\events\\orderupdatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\valueobjects\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\valueobjects\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\valueobjects\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\valueobjects\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\valueobjects\\productid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\valueobjects\\productid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\valueobjects\\ordername.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\valueobjects\\ordername.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\valueobjects\\orderlineid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\valueobjects\\orderlineid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\valueobjects\\orderid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\valueobjects\\orderid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\valueobjects\\customerid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\valueobjects\\customerid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\abstractions\\aggregate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\abstractions\\aggregate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\abstractions\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\abstractions\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\abstractions\\iaggregate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\abstractions\\iaggregate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\orders.domain\\abstractions\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41FFD162-599D-4F70-8162-A57E1921EAEC}|Orders.Domain\\Orders.Domain.csproj|solutionrelative:orders.domain\\abstractions\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\discount\\discount.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|solutionrelative:discount\\discount.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\carts\\storecart\\storecarthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\carts\\storecart\\storecarthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\carts\\storecart\\storecartendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\carts\\storecart\\storecartendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\discount\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|solutionrelative:discount\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\discount\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|solutionrelative:discount\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\discount\\protos\\discount.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|solutionrelative:discount\\protos\\discount.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\discount\\services\\discountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|solutionrelative:discount\\services\\discountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\discount\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|solutionrelative:discount\\models\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\discount\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|solutionrelative:discount\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\data\\cachedcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\data\\cachedcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\data\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\data\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\data\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\data\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\carts\\getcart\\getcartendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\carts\\getcart\\getcartendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\data\\dtos\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\data\\dtos\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\carts\\getcart\\getcarthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\carts\\getcart\\getcarthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\discount\\data\\discountcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|solutionrelative:discount\\data\\discountcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Migrations\\20251222184356_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Discount\\Migrations\\20251222184356_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\data\\cartdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\data\\cartdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\obj\\Debug\\net9.0\\Protos\\DiscountGrpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Discount\\obj\\Debug\\net9.0\\Protos\\DiscountGrpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\exceptions\\cartnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\exceptions\\cartnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\cartapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\cartapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\cart\\migrations\\20251220233149_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1FBCAE1-2290-4811-B984-5129BC069721}|Cart\\CartAPI.csproj|solutionrelative:cart\\migrations\\20251220233149_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\discount\\migrations\\20251222212341_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|solutionrelative:discount\\migrations\\20251222212341_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|c:\\users\\larry\\source\\repos\\erp_microservices\\discount\\migrations\\20251223174618_addactiveflag2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{613F7EF9-0453-425A-8962-337D8E882718}|Discount\\Discount.csproj|solutionrelative:discount\\migrations\\20251223174618_addactiveflag2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuditableEntityInterceptor.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "RelativeToolTip": "Orders.Infrastructure\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T20:08:12.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Extensions\\DatabaseExtensions.cs",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\Extensions\\DatabaseExtensions.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Extensions\\DatabaseExtensions.cs",
+              "RelativeToolTip": "Orders.Infrastructure\\Extensions\\DatabaseExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T18:53:22.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\OrderAPI\\Program.cs",
+              "RelativeDocumentMoniker": "OrderAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\OrderAPI\\Program.cs",
+              "RelativeToolTip": "OrderAPI\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T21:24:02.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\GlobalUsing.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\GlobalUsing.cs",
+              "RelativeToolTip": "Orders.Infrastructure\\GlobalUsing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T17:38:42.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Configurations\\CustomerConfiguration.cs",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\Data\\Configurations\\CustomerConfiguration.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Configurations\\CustomerConfiguration.cs",
+              "RelativeToolTip": "Orders.Infrastructure\\Data\\Configurations\\CustomerConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T04:04:30.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Configurations\\OrderConfiguration.cs",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\Data\\Configurations\\OrderConfiguration.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Configurations\\OrderConfiguration.cs",
+              "RelativeToolTip": "Orders.Infrastructure\\Data\\Configurations\\OrderConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:02:13.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderLineConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Configurations\\OrderLineConfiguration.cs",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\Data\\Configurations\\OrderLineConfiguration.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Configurations\\OrderLineConfiguration.cs",
+              "RelativeToolTip": "Orders.Infrastructure\\Data\\Configurations\\OrderLineConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:09:22.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "Orders.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T04:57:20.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Orders.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Orders.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\Orders.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Orders.Infrastructure.csproj",
+              "RelativeToolTip": "Orders.Infrastructure\\Orders.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-24T18:32:15.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251227180012_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Migrations\\20251227180012_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\Data\\Migrations\\20251227180012_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\Migrations\\20251227180012_InitialCreate.cs",
+              "RelativeToolTip": "Orders.Infrastructure\\Data\\Migrations\\20251227180012_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T18:00:12.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Orders.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T21:04:15.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Orders.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "Orders.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T21:03:46.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\OrderAPI\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "OrderAPI\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\OrderAPI\\DependencyInjection.cs",
+              "RelativeToolTip": "OrderAPI\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T21:05:14.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\GlobalUsing.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\GlobalUsing.cs",
+              "RelativeToolTip": "Orders.Domain\\GlobalUsing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:03:45.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\OrderAPI\\OrderAPI.csproj",
+              "RelativeDocumentMoniker": "OrderAPI\\OrderAPI.csproj",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\OrderAPI\\OrderAPI.csproj",
+              "RelativeToolTip": "OrderAPI\\OrderAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-24T19:29:16.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Models\\Order.cs",
+              "RelativeToolTip": "Orders.Domain\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:09:37.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Orders.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Orders.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T23:10:19.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderCreatedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Events\\OrderCreatedEvent.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\Events\\OrderCreatedEvent.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Events\\OrderCreatedEvent.cs",
+              "RelativeToolTip": "Orders.Domain\\Events\\OrderCreatedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:58:42.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderUpdatedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Events\\OrderUpdatedEvent.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\Events\\OrderUpdatedEvent.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Events\\OrderUpdatedEvent.cs",
+              "RelativeToolTip": "Orders.Domain\\Events\\OrderUpdatedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:01:35.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrderName.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\OrderName.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\ValueObjects\\OrderName.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\OrderName.cs",
+              "RelativeToolTip": "Orders.Domain\\ValueObjects\\OrderName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:50:04.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\Payment.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\ValueObjects\\Payment.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\Payment.cs",
+              "RelativeToolTip": "Orders.Domain\\ValueObjects\\Payment.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T23:42:15.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductId.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\ProductId.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\ValueObjects\\ProductId.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\ProductId.cs",
+              "RelativeToolTip": "Orders.Domain\\ValueObjects\\ProductId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:47:49.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\Address.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\ValueObjects\\Address.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\Address.cs",
+              "RelativeToolTip": "Orders.Domain\\ValueObjects\\Address.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAywBUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T23:36:48.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderLineId.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\OrderLineId.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\ValueObjects\\OrderLineId.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\OrderLineId.cs",
+              "RelativeToolTip": "Orders.Domain\\ValueObjects\\OrderLineId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T04:32:35.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderId.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\OrderId.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\ValueObjects\\OrderId.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\OrderId.cs",
+              "RelativeToolTip": "Orders.Domain\\ValueObjects\\OrderId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:44:28.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustomerId.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\CustomerId.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\ValueObjects\\CustomerId.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\ValueObjects\\CustomerId.cs",
+              "RelativeToolTip": "Orders.Domain\\ValueObjects\\CustomerId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T02:56:06.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\Exceptions\\DomainException.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "Orders.Domain\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T04:38:03.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Aggregate.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Abstractions\\Aggregate.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\Abstractions\\Aggregate.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Abstractions\\Aggregate.cs",
+              "RelativeToolTip": "Orders.Domain\\Abstractions\\Aggregate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T00:09:20.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IEntity.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Abstractions\\IEntity.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\Abstractions\\IEntity.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Abstractions\\IEntity.cs",
+              "RelativeToolTip": "Orders.Domain\\Abstractions\\IEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T23:37:46.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IAggregate.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Abstractions\\IAggregate.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\Abstractions\\IAggregate.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Abstractions\\IAggregate.cs",
+              "RelativeToolTip": "Orders.Domain\\Abstractions\\IAggregate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T00:02:08.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IDomainEvent.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Abstractions\\IDomainEvent.cs",
+              "RelativeDocumentMoniker": "Orders.Domain\\Abstractions\\IDomainEvent.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Abstractions\\IDomainEvent.cs",
+              "RelativeToolTip": "Orders.Domain\\Abstractions\\IDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T23:50:47.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Program.cs",
+              "RelativeDocumentMoniker": "Cart\\Program.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Program.cs",
+              "RelativeToolTip": "Cart\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:09:50.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "discount.proto",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Protos\\discount.proto",
+              "RelativeDocumentMoniker": "Discount\\Protos\\discount.proto",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Protos\\discount.proto",
+              "RelativeToolTip": "Discount\\Protos\\discount.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-12-21T22:54:17.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "StoreCartEndpoint.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Carts\\StoreCart\\StoreCartEndpoint.cs",
+              "RelativeDocumentMoniker": "Cart\\Carts\\StoreCart\\StoreCartEndpoint.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Carts\\StoreCart\\StoreCartEndpoint.cs",
+              "RelativeToolTip": "Cart\\Carts\\StoreCart\\StoreCartEndpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T05:15:25.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "StoreCartHandler.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Carts\\StoreCart\\StoreCartHandler.cs",
+              "RelativeDocumentMoniker": "Cart\\Carts\\StoreCart\\StoreCartHandler.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Carts\\StoreCart\\StoreCartHandler.cs",
+              "RelativeToolTip": "Cart\\Carts\\StoreCart\\StoreCartHandler.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAIBJwCIAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T05:15:59.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Cart\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Cart\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-23T19:04:52.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Cart\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Models\\Cart.cs",
+              "RelativeToolTip": "Cart\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:09:47.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Discount.csproj",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Discount.csproj",
+              "RelativeDocumentMoniker": "Discount\\Discount.csproj",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Discount.csproj",
+              "RelativeToolTip": "Discount\\Discount.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-22T04:01:17.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DiscountService.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Services\\DiscountService.cs",
+              "RelativeDocumentMoniker": "Discount\\Services\\DiscountService.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Services\\DiscountService.cs",
+              "RelativeToolTip": "Discount\\Services\\DiscountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T04:42:40.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CartDTO.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Data\\DTOs\\CartDTO.cs",
+              "RelativeDocumentMoniker": "Cart\\Data\\DTOs\\CartDTO.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Data\\DTOs\\CartDTO.cs",
+              "RelativeToolTip": "Cart\\Data\\DTOs\\CartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T19:31:16.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\appsettings.json",
+              "RelativeDocumentMoniker": "Cart\\appsettings.json",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\appsettings.json",
+              "RelativeToolTip": "Cart\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T04:39:34.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Coupon.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Models\\Coupon.cs",
+              "RelativeDocumentMoniker": "Discount\\Models\\Coupon.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Models\\Coupon.cs",
+              "RelativeToolTip": "Discount\\Models\\Coupon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T22:28:29.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Discount\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Discount\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-21T21:34:31.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Program.cs",
+              "RelativeDocumentMoniker": "Discount\\Program.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Program.cs",
+              "RelativeToolTip": "Discount\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T22:39:27.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\appsettings.json",
+              "RelativeDocumentMoniker": "Discount\\appsettings.json",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\appsettings.json",
+              "RelativeToolTip": "Discount\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-22T18:29:09.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CachedCartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Data\\CachedCartRepository.cs",
+              "RelativeDocumentMoniker": "Cart\\Data\\CachedCartRepository.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Data\\CachedCartRepository.cs",
+              "RelativeToolTip": "Cart\\Data\\CachedCartRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCcAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:09:50.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "GetCartEndpoint.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Carts\\GetCart\\GetCartEndpoint.cs",
+              "RelativeDocumentMoniker": "Cart\\Carts\\GetCart\\GetCartEndpoint.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Carts\\GetCart\\GetCartEndpoint.cs",
+              "RelativeToolTip": "Cart\\Carts\\GetCart\\GetCartEndpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:09:50.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Data\\CartRepository.cs",
+              "RelativeDocumentMoniker": "Cart\\Data\\CartRepository.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Data\\CartRepository.cs",
+              "RelativeToolTip": "Cart\\Data\\CartRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:09:49.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Data\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "Cart\\Data\\ICartRepository.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Data\\ICartRepository.cs",
+              "RelativeToolTip": "Cart\\Data\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:09:49.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GetCartHandler.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Carts\\GetCart\\GetCartHandler.cs",
+              "RelativeDocumentMoniker": "Cart\\Carts\\GetCart\\GetCartHandler.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Carts\\GetCart\\GetCartHandler.cs",
+              "RelativeToolTip": "Cart\\Carts\\GetCart\\GetCartHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:09:50.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20251223174618_AddActiveFlag2.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Migrations\\20251223174618_AddActiveFlag2.cs",
+              "RelativeDocumentMoniker": "Discount\\Migrations\\20251223174618_AddActiveFlag2.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Migrations\\20251223174618_AddActiveFlag2.cs",
+              "RelativeToolTip": "Discount\\Migrations\\20251223174618_AddActiveFlag2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T17:46:18.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20251222212341_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Migrations\\20251222212341_Initial.cs",
+              "RelativeDocumentMoniker": "Discount\\Migrations\\20251222212341_Initial.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Migrations\\20251222212341_Initial.cs",
+              "RelativeToolTip": "Discount\\Migrations\\20251222212341_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T21:23:42.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DiscountContext.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Data\\DiscountContext.cs",
+              "RelativeDocumentMoniker": "Discount\\Data\\DiscountContext.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Data\\DiscountContext.cs",
+              "RelativeToolTip": "Discount\\Data\\DiscountContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T18:20:33.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20251222184356_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Migrations\\20251222184356_Initial.cs",
+              "RelativeDocumentMoniker": "Discount\\Migrations\\20251222184356_Initial.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\Migrations\\20251222184356_Initial.cs",
+              "RelativeToolTip": "Discount\\Migrations\\20251222184356_Initial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T18:43:56.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DiscountGrpc.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\obj\\Debug\\net9.0\\Protos\\DiscountGrpc.cs",
+              "RelativeDocumentMoniker": "Discount\\obj\\Debug\\net9.0\\Protos\\DiscountGrpc.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Discount\\obj\\Debug\\net9.0\\Protos\\DiscountGrpc.cs",
+              "RelativeToolTip": "Discount\\obj\\Debug\\net9.0\\Protos\\DiscountGrpc.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAQwGcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T16:44:42.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CartDb.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Data\\CartDb.cs",
+              "RelativeDocumentMoniker": "Cart\\Data\\CartDb.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Data\\CartDb.cs",
+              "RelativeToolTip": "Cart\\Data\\CartDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:09:50.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "20251220233149_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Migrations\\20251220233149_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Cart\\Migrations\\20251220233149_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Migrations\\20251220233149_InitialCreate.cs",
+              "RelativeToolTip": "Cart\\Migrations\\20251220233149_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T23:31:49.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CartNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Exceptions\\CartNotFoundException.cs",
+              "RelativeDocumentMoniker": "Cart\\Exceptions\\CartNotFoundException.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\Exceptions\\CartNotFoundException.cs",
+              "RelativeToolTip": "Cart\\Exceptions\\CartNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:09:50.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "Cart\\GlobalUsing.cs",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\GlobalUsing.cs",
+              "RelativeToolTip": "Cart\\GlobalUsing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:09:50.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CartAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\CartAPI.csproj",
+              "RelativeDocumentMoniker": "Cart\\CartAPI.csproj",
+              "ToolTip": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Cart\\CartAPI.csproj",
+              "RelativeToolTip": "Cart\\CartAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-20T18:09:49.726Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

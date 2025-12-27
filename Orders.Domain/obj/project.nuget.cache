@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ujRXzXTpMM0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\larry\\source\\repos\\ERP_MicroServices\\Orders.Domain\\Orders.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\larry\\.nuget\\packages\\mediatr\\12.5.0\\mediatr.12.5.0.nupkg.sha512",
+    "C:\\Users\\larry\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\larry\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
